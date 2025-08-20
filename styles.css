@@ -1,0 +1,617 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav {
+    background-color: black;
+    width: 100%;
+}
+
+.navbar {
+    background-color: #02979d;
+    width: 100%;
+    padding-block: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navbar > a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #fff;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.nav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12rem;
+}
+
+.logo {
+    background-image: url("./images/logo\ ez.png");
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-size: cover;
+    height: 100px;
+    width: 400px;
+}
+
+.number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagePhone {
+    width: fit-content;
+    background-image: url("./images/phone.png");
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-size: cover;
+    height: 90px;
+    width: 90px;
+}
+
+#same {
+    background-color: none;
+}
+
+.phone {
+    margin-bottom: 15px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: small;
+}
+
+.number2 {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: small;
+    color: #e4700c;
+    font-weight: bolder;
+    margin-bottom: 20px;
+}
+
+.socialMedia {
+    background-color: none;
+}
+
+.stayconnected {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: small;
+    color: #000;
+    font-weight: bolder;
+}
+
+.socialLogo {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    gap: 0.3rem;
+}
+
+#nav {
+    background-color: #f8f8f8;
+}
+
+.pics {
+    background-image: url("./images/man.png");
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-size: cover;
+    height: 345px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 90px;
+    margin-bottom: 130px;
+    text-transform: capitalize;
+    color: #e4700c;
+}
+
+.maincontent {
+    background-color: #f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+}
+
+.word {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 980px;
+    font-size: 13px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.box {
+    box-shadow: 10px 10px 10px 10px #e2e2e2;
+    height: 240px;
+    width: 284px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.sign {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.cu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: capitalize;
+}
+
+.tf {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    margin-top: 10px;
+}
+
+.subscribeWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formWrapper {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #e4700c;
+    width: 78%;
+}
+
+
+.inputCont {
+    width: fit-content;
+    height: fit-content;
+    margin-top: 8px;
+    float: left;
+}
+
+.inputCont > input {
+    width: 483px;
+    height: 36px;
+    border: 1px solid #e4700c;
+}
+
+.inputCont > input::placeholder {
+    padding-left: 5px;
+}
+
+.inputContt {
+    width: fit-content;
+    height: fit-content;
+    margin-top: 8px;
+    margin-left: 20px;
+    float: left;
+}
+
+.inputContt > input {
+    width: 483px;
+    height: 36px;
+    border: 1px solid #e4700c;
+}
+
+.inputContt > input::placeholder {
+    padding-left: 5px;
+}
+
+.inputCont2 > input {
+    width: 100%;
+    height: 100px;
+    margin-top: 25px;
+    border: 1px solid #e4700c;
+}
+
+.inputCont2 > input::placeholder {
+    padding-left: 5px;
+    padding-top: 5px;
+}
+
+#bacmain {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+    color: #000;
+    font-weight: lighter;
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+
+#bacmain > input {
+    width: 50px;
+    height: 60px;
+    border: 1px solid #e4700c;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+button {
+    background-color: #f7933b;
+    border-radius: 6px;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    height: 60px;
+    width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    background-color: #e5e3df;
+    padding-top: 100px;
+}
+
+.mapfooter {
+    background-image: url("./images/map.png");
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-size: cover;
+    height: 200px;
+}
+
+.navfooter {
+    background-color: #eda05d;
+    width: 100%;
+    height: 30px;
+    padding-block: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navfooter > a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #fff;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.copyfooter {
+    background-color: #02979d;
+    width: 100%;
+    color: #fff;
+    height: 60px;
+    padding-block: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+@media (min-width: 320px) and (max-width: 500px)
+
+{
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: black;
+}
+
+.navbar {
+    background-color: #02979d;
+    padding-block: 10px;
+}
+
+.navbar > a {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 8px;
+  color: #fff;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.nav {
+    display: block;
+}
+
+.logo {
+    background-image: url("./images/logo\ ez.png");
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-size: cover;
+    height: 100px;
+    width: 400px;
+}
+
+.number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagePhone {
+    width: fit-content;
+    background-image: url("./images/phone.png");
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-size: cover;
+    height: 90px;
+    width: 90px;
+}
+
+#same {
+    background-color: none;
+    
+}
+
+.phone {
+    margin-bottom: 5px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: small;
+}
+
+.number2 {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: small;
+    color: #e4700c;
+    font-weight: bolder;
+    margin-bottom: 20px;
+}
+
+.socialMedia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.stayconnected {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: small;
+    color: #000;
+    font-weight: bolder;
+}
+
+.socialLogo {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    gap: 0.3rem;
+}
+
+#nav {
+    background-color: none;
+}
+
+.pics {
+    background-image: url("./images/man.png");
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-size: cover;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+    text-transform: capitalize;
+    color: #e4700c;
+}
+
+.maincontent {
+    background-color: #f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.word {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 5px;
+}
+
+.box {
+    box-shadow: 2px 2px 2px 2px #e2e2e2;
+    height: 210px;
+    width: 150px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.sign {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.cu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: capitalize;
+}
+
+.tf {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7px;
+    margin-top: 10px;
+}
+
+.subscribeWrapper {
+    background-color: none;
+}
+
+.formWrapper {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #e4700c;
+    width: 100%;
+    padding: 5px;
+}
+
+
+.inputCont {
+    width: fit-content;
+    height: fit-content;
+}
+
+.inputCont > input {
+    width: 100%;
+    height: 36px;
+    border: 1px solid #e4700c;
+}
+
+.inputCont > input::placeholder {
+    padding-left: 5px;
+}
+
+.inputContt {
+    width: fit-content;
+    height: fit-content;
+}
+
+.inputContt > input {
+    width: 100%;
+    height: 36px;
+    border: 1px solid #e4700c;
+}
+
+.inputContt > input::placeholder {
+    padding-left: 5px;
+}
+
+.inputCont2 > input {
+    width: 100%;
+    height: 100px;
+    margin-top: 25px;
+    border: 1px solid #e4700c;
+}
+
+.inputCont2 > input::placeholder {
+    padding-left: 5px;
+}
+
+#bacmain {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+    color: #000;
+    font-weight: lighter;
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+
+#bacmain > input {
+    width: 50px;
+    height: 60px;
+    border: 1px solid #e4700c;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+button {
+    background-color: #f7933b;
+    border-radius: 6px;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    height: 60px;
+    width: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    background-color: #e5e3df;
+    padding-top: 100px;
+}
+
+.mapfooter {
+    background-image: url("./images/map.png");
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-size: cover;
+    height: 50px;
+}
+
+.navfooter {
+    background-color: #eda05d;
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navfooter > a {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 8px;
+  color: #fff;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.copyfooter {
+    background-color: #02979d;
+    width: 100%;
+    color: #fff;
+    font-size: 7px;
+    height: 60px;
+    padding-block: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+}
